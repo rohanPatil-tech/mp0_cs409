@@ -1,1 +1,99 @@
-/* Your CSS here. */
+body { 
+    background-color: white; 
+    font-family: Arial, sans-serif; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+    margin: 0; 
+    transition: background-color 0.3s, color 0.3s; 
+} 
+body.dark-mode { 
+    background-color: #121212; 
+    color: white; 
+} 
+
+.card { 
+    background-color: #4CAF50; 
+    color: white; 
+    padding: 20px; 
+    width: 400px; 
+    border-radius: 15px; 
+    text-align: center; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); 
+    transition: background-color 0.3s, color 0.3s; 
+    max-width: 90%; overflow-wrap: break-word; 
+} 
+
+body.dark-mode .card { 
+    background-color: #1e1e1e; 
+    color: #f0f0f0; 
+} 
+
+.card img { 
+    width: 150px; 
+    height: 150px; 
+    border-radius: 50%; 
+    object-fit: cover; 
+} 
+.card h1 { 
+    margin: 10px 0 5px 0; 
+} 
+
+.card h2 { 
+    margin: 0 0 15px 0; 
+    font-weight: normal; 
+} 
+
+.card p { 
+    font-size: 14px; 
+    line-height: 1.5; 
+    text-align: center; 
+} 
+
+.card a { 
+    display: inline-block; 
+    margin-top: 15px; 
+    text-decoration: none; 
+    color: #ffffff; 
+    background-color: rgba(0,0,0,0.2); 
+    padding: 8px 15px; 
+    border-radius: 5px; 
+    text-align: center;
+    transition: background-color 0.3s; 
+} 
+
+.card a:hover { 
+    background-color: rgba(0,0,0,0.4); 
+} 
+
+body.dark-mode .card a:hover { 
+    background-color: rgba(255,255,255,0.2); 
+} 
+
+#toggle-dark { 
+    margin-bottom: 20px; 
+    padding: 10px 20px; 
+    border: none; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    font-size: 16px; 
+    background-color: #4CAF50; 
+    color: white; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3); 
+    transition: background-color 0.3s, color 0.3s; 
+} 
+
+#toggle-dark:hover { 
+    background-color: #45a049; 
+} 
+
+body.dark-mode #toggle-dark { 
+    background-color: #bb86fc; 
+    color: #121212; 
+} 
+
+body.dark-mode #toggle-dark:hover { 
+    background-color: #9b5de5; 
+}
